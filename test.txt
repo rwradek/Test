@@ -1,2 +1,3 @@
 - Test Test :)
 - Zmiana synchronizacji z GitHub
+- test restor - staged
