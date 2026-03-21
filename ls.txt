@@ -1,0 +1,7 @@
+total 16
+drwxr-xr-x   6 radoslawwojciaczyk  staff  192 21 mar 20:09 .
+drwxr-xr-x@  6 radoslawwojciaczyk  staff  192 14 mar 14:47 ..
+drwxr-xr-x  14 radoslawwojciaczyk  staff  448 21 mar 20:08 .git
+-rw-r--r--   1 radoslawwojciaczyk  staff    9 21 mar 20:08 historia.txt
+-rw-r--r--   1 radoslawwojciaczyk  staff    0 21 mar 20:09 ls.txt
+-rw-r--r--   1 radoslawwojciaczyk  staff   48 21 mar 20:08 test.txt
